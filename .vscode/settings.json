@@ -1,0 +1,7 @@
+{
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda",
+  "python.condaPath": "/home/wangwenyuan/miniconda3/bin/conda",
+  "python.defaultInterpreterPath": "/home/wangwenyuan/miniconda3/envs/ACMMM-temp/bin/python",
+  "python.terminal.activateEnvironment": true
+}

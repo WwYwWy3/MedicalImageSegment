@@ -1,0 +1,9 @@
+# Datasets
+/datasets/
+models/custom/
+/weights/
+
+# Python bytecode
+*.pyc
+*.pyo
+__pycache__/

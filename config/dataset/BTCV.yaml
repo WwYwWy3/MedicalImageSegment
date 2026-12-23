@@ -1,0 +1,39 @@
+DATASET:
+  MODALITY: CT
+  SPLIT:
+    TRAIN: config/dataset/split/BTCV/train.yaml
+    VALIDATION: config/dataset/split/BTCV/validation.yaml
+    TEST: config/dataset/split/BTCV/validation.yaml
+  CLASSNUMS: 14
+  FRONTCLASS: 13
+  LABEL:
+    0: "background"
+    1: "Spleen (spleen)"
+    2: "Right Kidney (rkid)"
+    3: "Left Kidney (lkid)"
+    4: "Gallbladder (gall)"
+    5: "Esophagus (eso)"
+    6: "Liver (liver)"
+    7: "Stomach (sto)"
+    8: "Aorta (aorta)"
+    9: "Inferior Vena Cava (IVC)"
+    10: "Portal Vein and Splenic Vein (veins)"
+    11: "Pancreas (pancreas)"
+    12: "Right Adrenal Gland (rad)"
+    13: "Left Adrenal Gland (lad)"
+  COLOR:
+    0: [0, 0, 0]          # background 黑
+    1: [255, 0, 0]        # spleen 红
+    2: [0, 255, 0]        # rkid 绿
+    3: [0, 0, 255]        # lkid 蓝
+    4: [255, 255, 0]      # gall 黄
+    5: [255, 0, 255]      # eso 品红
+    6: [0, 255, 255]      # liver 青
+    7: [255, 128, 0]      # sto 橙
+    8: [128, 0, 255]      # aorta 紫
+    9: [0, 128, 255]      # IVC 天蓝
+    10: [128, 255, 0]     # veins 黄绿
+    11: [255, 0, 128]     # pancreas 玫红
+    12: [0, 255, 128]     # rad 春绿
+    13: [255, 255, 255]   # lad 白
+  MERGE: null
