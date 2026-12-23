@@ -1,23 +1,6 @@
-# ACMMM 医学图像分割项目使用教程
+# 医学图像分割项目使用教程
 
 本项目支持 2D / 3D 医学图像分割模型的训练、验证、测试、可视化以及指定 case 的批量推断。
-
-## 1. 环境与目录
-
-### Python 环境
-
-```bash
-cd /mnt/f/ACMMM/codes
-conda activate ACMMM-temp
-```
-
-或直接使用环境中的 Python：
-
-```bash
-/home/wangwenyuan/miniconda3/envs/ACMMM-temp/bin/python
-```
-
-### 主要文件说明
 
 ```text
 codes/
@@ -49,7 +32,7 @@ codes/
 主配置文件为 `config/train_config.yaml`。
 
 ```yaml
-BASE_WORKSPACE: /mnt/f/ACMMM/codes
+BASE_WORKSPACE: 
 
 MODEL: unet                  # 模型名称，需存在于 config/model.yaml
 MODE: train                  # train / test / validation / visualize
@@ -120,18 +103,7 @@ DATASET:
 切换损失权重、优化器、学习率调度器和评估指标，直接修改对应的 `LOSS`、`OPTIMIZER`、`LR_SCHEDULER`、`EVALUATION` 字段即可。
 
 ## 3. 训练
-
 ```bash
-cd /mnt/f/ACMMM/codes
-/home/wangwenyuan/miniconda3/envs/ACMMM-temp/bin/python admin.py \
-  --config config/train_config.yaml \
-  --mode train
-```
-
-也可以启用环境后直接运行：
-
-```bash
-conda activate ACMMM-temp
 python admin.py --config config/train_config.yaml --mode train
 ```
 
